@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5E6D3"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/mainLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="309dp"
+            android:layout_height="101dp"
+            android:layout_marginBottom="24dp"
+            android:text="☕ Coffee Shop"
+            android:textColor="#5D4037"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/displayBox"
+            android:layout_width="280dp"
+            android:layout_height="65dp"
+            android:hint="Your Order"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:background="#FFFFFF"
+            android:elevation="6dp"
+            android:padding="10dp"
+            android:layout_marginBottom="22dp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="25dp">
+
+            <Button
+                android:id="@+id/btnMinus"
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:text="-"
+                android:textSize="28sp"
+                android:backgroundTint="#8D6E63"/>
+
+            <Button
+                android:id="@+id/btnCircle"
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:text="1"
+                android:textSize="24sp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:backgroundTint="#D7CCC8"/>
+
+            <Button
+                android:id="@+id/btnPlus"
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:text="+"
+                android:textSize="28sp"
+                android:backgroundTint="#6D4C41"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="18dp">
+
+            <Button
+                android:id="@+id/btnChapati"
+                android:layout_width="140dp"
+                android:layout_height="60dp"
+                android:text="🥙 Chapati"
+                android:backgroundTint="#C49A6C"/>
+
+            <Space
+                android:layout_width="18dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnBread"
+                android:layout_width="140dp"
+                android:layout_height="60dp"
+                android:text="🍞 Bread"
+                android:backgroundTint="#A1887F"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="35dp">
+
+            <Button
+                android:id="@+id/btnCoffee"
+                android:layout_width="140dp"
+                android:layout_height="60dp"
+                android:text="☕ Coffee"
+                android:backgroundTint="@color/cardview_dark_background"/>
+
+            <Space
+                android:layout_width="18dp"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnDoughnut"
+                android:layout_width="140dp"
+                android:layout_height="60dp"
+                android:text="🍩 Doughnut"
+                android:backgroundTint="#8D6E63"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnPlace"
+            android:layout_width="297dp"
+            android:layout_height="174dp"
+            android:backgroundTint="#4E342E"
+            android:text="PLACE ORDER"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
